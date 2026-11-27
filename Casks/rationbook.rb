@@ -1,6 +1,6 @@
 cask "rationbook" do
-  version "0.1.2,4"
-  sha256 "c12e750bc0813920322d19ec537900f9c87732fc47337bb41e0ec8a81f1a073f"
+  version "0.1.3,6"
+  sha256 "222c8d5a4ec7a9088d20dae7ac0e5c396b77f8002d17eab243eef30204094d2e"
 
   url "https://github.com/attomus/rationbook/releases/download/v#{version.before_comma}/Rationbook-#{version.before_comma}.zip"
   name "Rationbook"

@@ -1,10 +1,9 @@
 class Rationbook < Formula
   desc "Local Codex and Claude capacity monitor CLI"
   homepage "https://github.com/attomus/rationbook"
-  url "https://github.com/attomus/rationbook/releases/download/v0.1.2/Rationbook-0.1.2.zip"
-  sha256 "c12e750bc0813920322d19ec537900f9c87732fc47337bb41e0ec8a81f1a073f"
+  url "https://github.com/attomus/rationbook/releases/download/v0.1.3/Rationbook-0.1.3.zip"
+  sha256 "222c8d5a4ec7a9088d20dae7ac0e5c396b77f8002d17eab243eef30204094d2e"
   license "Apache-2.0"
-  revision 1
 
   depends_on arch: :arm64
   depends_on :macos
